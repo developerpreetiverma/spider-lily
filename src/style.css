@@ -1,0 +1,12 @@
+@import '@fontsource/cormorant-garamond/500-italic.css';
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; background: #060205; overflow: hidden; color: #fff; }
+canvas { display: block; width: 100vw; height: 100dvh; cursor: grab; touch-action: none; }
+.line { position: fixed; left: 0; right: 0; text-align: center; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 500; font-size: clamp(22px, 5.2vmin, 50px); pointer-events: none; padding: 0 16px; text-shadow: 0 0 24px #060205, 0 0 10px #060205; }
+#line1 { bottom: 19vh; } #line2 { bottom: 11.6vh; color: #a9f0cb; }
+span { white-space: pre; }
+#bar { position: fixed; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); }
+button { padding: 9px 16px; border: 1px solid #ffffff24; border-radius: 99px; background: #1c0a1099; color: #f6e3e6; font: 500 13px system-ui, sans-serif; cursor: pointer; }
+button:hover { background: #3a1420; }
+button:focus-visible { outline: 2px solid #ff6b84; outline-offset: 2px; }
+#fallback { position: fixed; inset: 0; margin: auto; height: fit-content; padding: 24px; text-align: center; font: 16px system-ui, sans-serif; }
