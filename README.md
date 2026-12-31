@@ -2,6 +2,8 @@
 
 A red spider lily made of light. Goodbyes in 20 languages gather into a bud, the flower opens, and its leaves grow only after the red has gone. Real spider lilies do the same: the flower and the leaves are never there together.
 
+Try it live: https://developerpreetiverma.github.io/spider-lily/
+
 Made by [@commerce2coding](https://www.instagram.com/commerce2coding/) with Three.js and Vite.
 
 ## Run it
